@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahad Azam - IT Graduate | Web & Software Developer</title>
+    <meta name="description"
+        content="Portfolio of Fahad Azam - IT Graduate specializing in Web Development, Software Development, POS Systems, and AI Chatbot Development">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="font-inter bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#"
+                    class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                    FA
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#certifications" class="nav-link">Certifications</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="theme-toggle"
+                        class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:inline"></i>
+                    </button>
+                    <button id="mobile-menu-btn"
+                        class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#home" class="block py-2 nav-link">Home</a>
+                <a href="#about" class="block py-2 nav-link">About</a>
+                <a href="#skills" class="block py-2 nav-link">Skills</a>
+                <a href="#certifications" class="block py-2 nav-link">Certifications</a>
+                <a href="#projects" class="block py-2 nav-link">Projects</a>
+                <a href="#contact" class="block py-2 nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="flex-1 text-center md:text-left">
+                    <div class="inline-block mb-4">
+                        <span
+                            class="px-4 py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-full text-sm font-medium">
+                            Welcome to my portfolio
+                        </span>
+                    </div>
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-4 animate-fade-in">
+                        Hi, I'm <span
+                            class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Fahad
+                            Azam</span>
+                    </h1>
+                    <h2 class="text-2xl md:text-3xl text-gray-600 dark:text-gray-400 mb-6 animate-fade-in-delay-1">
+                        IT Graduate | Web & Software Developer
+                    </h2>
+                    <p class="text-lg text-gray-600 dark:text-gray-400 mb-8 max-w-2xl animate-fade-in-delay-2">
+                        Passionate about creating innovative solutions in <strong>Website Development</strong>,
+                        <strong>Software Development</strong>,
+                        <strong>POS Systems</strong>, and <strong>Inventory Management Systems</strong>. Experienced in
+                        building robust applications
+                        with modern technologies.
+                    </p>
+                    <div class="flex flex-wrap gap-4 justify-center md:justify-start animate-fade-in-delay-3">
+                        <a href="#projects" class="btn-primary">
+                            View My Work
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#contact" class="btn-secondary">
+                            Get In Touch
+                            <i class="fas fa-envelope ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="flex gap-4 mt-8 justify-center md:justify-start animate-fade-in-delay-4">
+                        <a href="https://github.com/fahadazam" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/fahadazam" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:fahad@example.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://twitter.com/fahadazam" target="_blank" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex-1 flex justify-center animate-fade-in-delay-2">
+                    <div class="relative">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full blur-3xl opacity-20 animate-pulse">
+                        </div>
+                        <div
+                            class="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-blue-600 dark:border-purple-600 shadow-2xl">
+                            <img src="fahad.jpg" alt="Fahad Azam" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-gray-50 dark:bg-gray-800/50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know more about my background and expertise</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-bold mb-4">Full-Stack Developer & AI Enthusiast</h3>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                        As an IT Graduate with a passion for technology, I specialize in creating comprehensive
+                        solutions
+                        that bridge the gap between user needs and technical implementation. My expertise spans across
+                        <strong>front-end and back-end development</strong>, enabling me to build complete, scalable
+                        applications.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                        I have hands-on experience with modern technologies including <strong>HTML, CSS, JavaScript,
+                            React,
+                            Tailwind CSS, Node.js, and TypeScript</strong>. My work in developing <strong>POS
+                            Systems</strong> and
+                        <strong>Inventory Management Systems</strong> has given me deep insights into building
+                        business-critical applications.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                        Beyond traditional web development, I'm passionate about <strong>AI and chatbot
+                            development</strong>.
+                        I leverage platforms like <strong>Dialogflow and N8N</strong> to build fully automated systems
+                        that
+                        enhance user experiences and streamline business processes.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="stat-card">
+                        <div class="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">3+</div>
+                        <div class="text-gray-600 dark:text-gray-400">Years Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="text-4xl font-bold text-purple-600 dark:text-purple-400 mb-2">20+</div>
+                        <div class="text-gray-600 dark:text-gray-400">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="text-4xl font-bold text-green-600 dark:text-green-400 mb-2">15+</div>
+                        <div class="text-gray-600 dark:text-gray-400">Technologies</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="text-4xl font-bold text-orange-600 dark:text-orange-400 mb-2">100%</div>
+                        <div class="text-gray-600 dark:text-gray-400">Client Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Technical Skills</h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Front-End Development -->
+                <div class="skill-category">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-14 h-14 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center mr-4 shadow-lg shadow-blue-500/30">
+                            <i class="fas fa-code text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Front-End</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>HTML/CSS</span>
+                                <span class="text-sm text-gray-500">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>JavaScript</span>
+                                <span class="text-sm text-gray-500">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>React</span>
+                                <span class="text-sm text-gray-500">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>Tailwind CSS</span>
+                                <span class="text-sm text-gray-500">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Back-End Development -->
+                <div class="skill-category">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-14 h-14 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-xl flex items-center justify-center mr-4 shadow-lg shadow-emerald-500/30">
+                            <i class="fas fa-server text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Back-End</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>Node.js</span>
+                                <span class="text-sm text-gray-500">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-green" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>TypeScript</span>
+                                <span class="text-sm text-gray-500">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-green" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>Express.js</span>
+                                <span class="text-sm text-gray-500">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-green" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>MongoDB</span>
+                                <span class="text-sm text-gray-500">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-green" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Applications -->
+                <div class="skill-category">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-14 h-14 bg-gradient-to-br from-purple-500 to-pink-600 rounded-xl flex items-center justify-center mr-4 shadow-lg shadow-purple-500/30">
+                            <i class="fas fa-briefcase text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Business Apps</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>POS Systems</span>
+                                <span class="text-sm text-gray-500">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-purple" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>Inventory Mgmt</span>
+                                <span class="text-sm text-gray-500">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-purple" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>Database Design</span>
+                                <span class="text-sm text-gray-500">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-purple" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>API Development</span>
+                                <span class="text-sm text-gray-500">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-purple" style="width: 87%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & Automation -->
+                <div class="skill-category">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-14 h-14 bg-gradient-to-br from-orange-500 to-red-600 rounded-xl flex items-center justify-center mr-4 shadow-lg shadow-orange-500/30">
+                            <i class="fas fa-robot text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">AI & Automation</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>Dialogflow</span>
+                                <span class="text-sm text-gray-500">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-orange" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>N8N</span>
+                                <span class="text-sm text-gray-500">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-orange" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>Chatbot Dev</span>
+                                <span class="text-sm text-gray-500">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-orange" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span>Automation</span>
+                                <span class="text-sm text-gray-500">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress-orange" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technology Icons -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold text-center mb-8">Technologies I Use</h3>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="tech-icon" title="HTML5">
+                        <i class="fab fa-html5 text-orange-600"></i>
+                    </div>
+                    <div class="tech-icon" title="CSS3">
+                        <i class="fab fa-css3-alt text-blue-600"></i>
+                    </div>
+                    <div class="tech-icon" title="JavaScript">
+                        <i class="fab fa-js text-yellow-500"></i>
+                    </div>
+                    <div class="tech-icon" title="React">
+                        <i class="fab fa-react text-cyan-500"></i>
+                    </div>
+                    <div class="tech-icon" title="Node.js">
+                        <i class="fab fa-node-js text-green-600"></i>
+                    </div>
+                    <div class="tech-icon" title="Git">
+                        <i class="fab fa-git-alt text-red-600"></i>
+                    </div>
+                    <div class="tech-icon" title="GitHub">
+                        <i class="fab fa-github text-gray-800 dark:text-gray-200"></i>
+                    </div>
+                    <div class="tech-icon" title="NPM">
+                        <i class="fab fa-npm text-red-600"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-20 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <p class="section-subtitle">Professional certifications and credentials</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Certification Card 1 -->
+                <div class="cert-card group">
+                    <div class="flex items-start mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center mr-4 flex-shrink-0 shadow-lg shadow-blue-500/30">
+                            <i class="fas fa-certificate text-white text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold mb-1">Foundation of Cybersecurity by Google.</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400">Google</p>
+                            <p class="text-xs text-gray-400 dark:text-gray-500 mt-1">
+                                <i class="fas fa-calendar-alt mr-1"></i>Issued: September 26, 2023
+                            </p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-3">
+                        In the Foundations of Cybersecurity course, students will develop essential knowledge and
+                        explore concepts related to the function and operations of cybersecurity. This includes
+                        examining cyberattacks and threats, and how enacting security policies can minimize risk to a
+                        computer system.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold text-blue-600 dark:text-blue-400">
+                            <i class="fas fa-check-circle mr-1"></i>Verified
+                        </span>
+                        <a href="https://coursera.org/share/1c0a6c9513a73529a915af14b27d80e6"
+                            class="text-xs text-gray-500 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                            View Credential <i class="fas fa-external-link-alt ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certification Card 2 -->
+                <div class="cert-card group">
+                    <div class="flex items-start mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-xl flex items-center justify-center mr-4 flex-shrink-0 shadow-lg shadow-emerald-500/30">
+                            <i class="fas fa-award text-white text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold mb-1">Full-Stack Developer</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400">Tech Academy</p>
+                            <p class="text-xs text-gray-400 dark:text-gray-500 mt-1">
+                                <i class="fas fa-calendar-alt mr-1"></i>Issued: Mar 2024
+                            </p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-3">
+                        Advanced certification in full-stack development including Node.js, React, and database
+                        management.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+                            <i class="fas fa-check-circle mr-1"></i>Verified
+                        </span>
+                        <a href="#"
+                            class="text-xs text-gray-500 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
+                            View Credential <i class="fas fa-external-link-alt ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certification Card 3 -->
+                <div class="cert-card group">
+                    <div class="flex items-start mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-600 rounded-xl flex items-center justify-center mr-4 flex-shrink-0 shadow-lg shadow-purple-500/30">
+                            <i class="fas fa-robot text-white text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold mb-1">AI & Chatbot Development</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400">AI Institute</p>
+                            <p class="text-xs text-gray-400 dark:text-gray-500 mt-1">
+                                <i class="fas fa-calendar-alt mr-1"></i>Issued: Feb 2024
+                            </p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-3">
+                        Specialized certification in AI chatbot development using Dialogflow and automation tools.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold text-purple-600 dark:text-purple-400">
+                            <i class="fas fa-check-circle mr-1"></i>Verified
+                        </span>
+                        <a href="#"
+                            class="text-xs text-gray-500 hover:text-purple-600 dark:hover:text-purple-400 transition-colors">
+                            View Credential <i class="fas fa-external-link-alt ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Add more certification cards as needed -->
+                <!-- You can duplicate the above structure and customize with your actual certifications -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6 bg-gray-50 dark:bg-gray-800/50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">A showcase of my recent work and accomplishments</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: POS Billing System -->
+                <div class="project-card group">
+                    <div
+                        class="relative overflow-hidden rounded-lg mb-4 h-48 bg-gradient-to-br from-blue-500 to-purple-600">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-cash-register text-white text-6xl opacity-50"></i>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <a href="https://github.com/fahadazam/pos-system" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span
+                            class="tech-badge bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400">React</span>
+                        <span
+                            class="tech-badge bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400">Node.js</span>
+                        <span
+                            class="tech-badge bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-400">MongoDB</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">POS Billing System</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">
+                        A comprehensive Point of Sale system with inventory tracking, sales reporting, and customer
+                        management.
+                        Features real-time updates and receipt printing capabilities.
+                    </p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i class="fas fa-star text-yellow-500 mr-1"></i>
+                        <span>Featured Project</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: Inventory Management System -->
+                <div class="project-card group">
+                    <div
+                        class="relative overflow-hidden rounded-lg mb-4 h-48 bg-gradient-to-br from-green-500 to-teal-600">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-boxes text-white text-6xl opacity-50"></i>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <a href="https://github.com/fahadazam/inventory-system" target="_blank"
+                                    class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span
+                            class="tech-badge bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400">TypeScript</span>
+                        <span
+                            class="tech-badge bg-cyan-100 text-cyan-700 dark:bg-cyan-900/30 dark:text-cyan-400">Tailwind</span>
+                        <span
+                            class="tech-badge bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-400">Express</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Inventory Management System</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">
+                        Advanced inventory tracking solution with stock alerts, supplier management, and detailed
+                        analytics.
+                        Includes barcode scanning and automated reordering features.
+                    </p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i class="fas fa-code-branch mr-1"></i>
+                        <span>Open Source</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: AI Chatbot Automation -->
+                <div class="project-card group">
+                    <div
+                        class="relative overflow-hidden rounded-lg mb-4 h-48 bg-gradient-to-br from-purple-500 to-pink-600">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-robot text-white text-6xl opacity-50"></i>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="flex gap-4">
+                                <a href="https://github.com/fahadazam/ai-chatbot" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span
+                            class="tech-badge bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-400">Dialogflow</span>
+                        <span
+                            class="tech-badge bg-pink-100 text-pink-700 dark:bg-pink-900/30 dark:text-pink-400">N8N</span>
+                        <span
+                            class="tech-badge bg-indigo-100 text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-400">AI</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">AI Chatbot Automation System</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">
+                        Fully automated customer service chatbot using Dialogflow and N8N. Handles inquiries,
+                        processes orders, and integrates with multiple business systems seamlessly.
+                    </p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i class="fas fa-brain mr-1"></i>
+                        <span>AI Powered</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://github.com/fahadazam" target="_blank" class="btn-secondary">
+                    View All Projects on GitHub
+                    <i class="fab fa-github ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss your next project or opportunity</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-8">
+                            Feel free to reach out for collaborations, project inquiries, or just a friendly chat about
+                            technology!
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div
+                                class="w-12 h-12 bg-blue-100 dark:bg-blue-900/30 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-envelope text-blue-600 dark:text-blue-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Email</h4>
+                                <a href="mailto:fahad.azam@example.com"
+                                    class="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400">
+                                    fadibaloch544@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div
+                                class="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-phone text-green-600 dark:text-green-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Phone</h4>
+                                <a href="tel:+1234567890"
+                                    class="text-gray-600 dark:text-gray-400 hover:text-green-600 dark:hover:text-green-400">
+                                   03322375372
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div
+                                class="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-purple-600 dark:text-purple-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Location</h4>
+                                <p class="text-gray-600 dark:text-gray-400">
+                                    Available for Remote Work
+                                    Quetta
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <h4 class="font-semibold mb-4">Follow Me</h4>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/fahadazam" target="_blank" class="social-link-large">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com/in/fahadazam" target="_blank" class="social-link-large">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://twitter.com/fahadazam" target="_blank" class="social-link-large">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://instagram.com/fahadazam" target="_blank" class="social-link-large">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium mb-2">Your Name</label>
+                            <input type="text" id="name" name="name" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium mb-2">Your Email</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-primary justify-center">
+                            Send Message
+                            <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                    <div id="form-message" class="mt-4 text-center hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Fahad Azam</h3>
+                    <p class="text-gray-400">
+                        IT Graduate passionate about creating innovative web solutions.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-blue-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-blue-400 transition-colors">About</a></li>
+                        <li><a href="#skills" class="hover:text-blue-400 transition-colors">Skills</a></li>
+                        <li><a href="#certifications" class="hover:text-blue-400 transition-colors">Certifications</a>
+                        </li>
+                        <li><a href="#projects" class="hover:text-blue-400 transition-colors">Projects</a></li>
+                        <li><a href="#contact" class="hover:text-blue-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Connect</h4>
+                    <div class="flex gap-4">
+                        <a href="https://github.com/fahadazam" target="_blank"
+                            class="hover:text-blue-400 transition-colors">
+                            <i class="fab fa-github text-2xl"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/fahadazam" target="_blank"
+                            class="hover:text-blue-400 transition-colors">
+                            <i class="fab fa-linkedin text-2xl"></i>
+                        </a>
+                        <a href="https://twitter.com/fahadazam" target="_blank"
+                            class="hover:text-blue-400 transition-colors">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="mailto:fahad.azam@example.com" class="hover:text-blue-400 transition-colors">
+                            <i class="fas fa-envelope text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Fahad Azam. All rights reserved. Built with using HTML, CSS & JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top"
+        class="fixed bottom-8 right-8 w-12 h-12 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 flex items-center justify-center z-40">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
